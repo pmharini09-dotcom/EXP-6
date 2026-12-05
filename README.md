@@ -57,19 +57,22 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-<img width="947" height="714" alt="ex6d2" src="https://github.com/user-attachments/assets/60cba631-fb44-4f44-aa4f-ce27bf2d5a5b" />
+<img width="1638" height="752" alt="Screenshot 2026-12-05 221522" src="https://github.com/user-attachments/assets/66f0e8ec-3333-4de8-bcb3-cace58ea3ccf" />
+<img width="1643" height="692" alt="Screenshot 2026-12-05 221542" src="https://github.com/user-attachments/assets/b8b45167-5044-4453-9553-56dc78d9314f" />
+
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-<img width="957" height="704" alt="ex6d3" src="https://github.com/user-attachments/assets/6a87febe-52eb-4f8d-934c-c9238ca8d39f" />
+<img width="1635" height="728" alt="Screenshot 2026-12-05 221607" src="https://github.com/user-attachments/assets/df7bc5ec-c3b8-422b-9a16-ed0a9af1db3d" />
+<img width="1662" height="731" alt="Screenshot 2026-12-05 221629" src="https://github.com/user-attachments/assets/f41b180c-52d2-4a11-ab2d-a702e14b499e" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
-
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
 ### A. Positive displacement of core
 
